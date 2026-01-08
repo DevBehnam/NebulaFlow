@@ -1,0 +1,15 @@
+<!--
+    Name: NebulaFlow: Catppuccin Macchiato
+    IsDark: True
+    HasBlur: True
+-->
+
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="../src/Base.xaml" />
+        <ResourceDictionary Source="../src/palettes/Catppuccin.Macchiato.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+
+</ResourceDictionary>
