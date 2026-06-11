@@ -1,6 +1,5 @@
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:m="http://schemas.modernwpf.com/2019"
     xmlns:system="clr-namespace:System;assembly=mscorlib">
 
     <ResourceDictionary.MergedDictionaries>
@@ -8,16 +7,17 @@
     </ResourceDictionary.MergedDictionaries>
 
 
+    <!-- PALETTE_INSERTION_POINT -->
+
+
     <!-- Blur behind the window -->
     <system:Boolean x:Key="ThemeBlurEnabled">True</system:Boolean>
 
     <!-- Margins for the list of results -->
-    <Thickness x:Key="ResultMargin">0</Thickness>
-
+    <Thickness x:Key="ResultMargin">0 0 0 4</Thickness>
 
     <CornerRadius x:Key="ItemRadius">10</CornerRadius>
     <Thickness x:Key="ItemMargin">5 1</Thickness>
-
 
     <!-- Main window background -->
     <Style x:Key="WindowBorderStyle" TargetType="{x:Type Border}" BasedOn="{StaticResource BaseWindowBorderStyle}">
@@ -143,14 +143,12 @@
         <Setter Property="Background" Value="{StaticResource SelectedResultBulletForegroundBrush}" />
     </Style>
 
-
     <!-- Highlighted text -->
     <Style x:Key="HighlightStyle">
         <Setter Property="Inline.Foreground" Value="{StaticResource HighlightedTextBackgroundBrush}" />
         <Setter Property="Inline.FontStyle" Value="Normal" />
         <Setter Property="Inline.FontWeight" Value="Normal" />
     </Style>
-
 
     <!-- Scrollbar container -->
     <Style x:Key="ScrollBarStyle" TargetType="{x:Type ScrollBar}" BasedOn="{StaticResource BaseScrollBarStyle}">

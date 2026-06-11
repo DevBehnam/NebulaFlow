@@ -1,0 +1,33 @@
+{
+    "Name": "Catppuccin Macchiato",
+    "IsDark": true,
+    "HasBlur": true,
+    
+    "BackgroundBrush": "#a01e2030",
+    "MainForegroundBrush": "#b7bdf8",
+    "ProgressbarForegroundBrush": "#c6a0f6",
+    "DetailsForegroundBrush": "#8bd5ca",
+    "SearchIconForegroundBrush": "#f5bde6",
+    "SuggestionForegroundBrush": "#50c6a0f6",
+    "SelectedTextBackgroundBrush": "#807dc4e4",
+    "HighlightedTextBackgroundBrush": "#cad3f5",
+    "CaretBrush": "#7dc4e4",
+    "PreviewTitleForeground": "#91d7e3",
+    "PreviewTextForeground": "#a6da95",
+    "PreviewGlyphForeground": "#8bd5ca",
+    "ResultTitleForegroundBrush": "#8aadf4",
+    "ResultTextForegroundBrush": "#91d7e3",
+    "ResultGlyphForegroundBrush": "#eed49f",
+    "ResultBulletForegroundBrush": "#85a6da95",
+    "SelectedResultTitleForegroundBrush": "#c6a0f6",
+    "SelectedResultTextForegroundBrush": "#f5bde6",
+    "SelectedResultGlyphForegroundBrush": "#a6da95",
+    "SelectedResultBulletForegroundBrush": "#f0a6da95",
+    "HotKeyForegroundBrush": "#ee99a0",
+    "SelectedHotKeyForegroundBrush": "#f4dbd6",
+    "MainBorderBrush": "Transparent",
+    "SeparatorForegroundGradient": "#64c6a0f6",
+    "ItemSelectedBackgroundColor": "#55c6a0f6",
+
+    "GradientBrushes": ["SeparatorForegroundGradient", "ItemSelectedBackgroundColor"]
+}
